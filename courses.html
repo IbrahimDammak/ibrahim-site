@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cours suivis et projets réalisés par Ibrahim DAMMAK">
+    <meta name="author" content="Ibrahim DAMMAK">
+    <title>Projets | Ibrahim DAMMAK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lexend:wght@100..900&family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Header with Navigation -->
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Accueil - Ibrahim DAMMAK">
+                    <span class="logo-text">Ibrahim DAMMAK</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+                <span class="hamburger"></span>
+            </button>
+            <nav id="main-nav" class="main-nav" role="navigation" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="academics.html" class="nav-link">Parcours</a></li>
+                    <li><a href="skills.html" class="nav-link">Compétences</a></li>
+                    <li><a href="experience.html" class="nav-link">Expériences</a></li>
+                    <li><a href="events.html" class="nav-link">Événements</a></li>
+                    <li><a href="courses.html" class="nav-link active" aria-current="page">Projets</a></li>
+                    <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title">Projets</h1>
+                <p class="page-subtitle">Mes formations et réalisations académiques</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title" class="section-title">Projets Réalisés</h2>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card featured">
+                        <figure class="project-image">
+                            <div class="project-overlay">
+                                <span class="project-category">Machine Learning</span>
+                            </div>
+                        </figure>
+                        <div class="project-content">
+                            <h3>Système de Détection de Type de Tissu</h3>
+                            <p class="project-context">Hackathon - Projet d'équipe</p>
+                            <p class="project-description">
+                                Développement d'un système de reconnaissance d'images capable d'identifier 
+                                différents types de tissus avec une précision de 92%.
+                            </p>
+                            <div class="project-details">
+                                <h4>Fonctionnalités</h4>
+                                <ul>
+                                    <li>Classification automatique des tissus</li>
+                                    <li>Interface utilisateur intuitive</li>
+                                    <li>Visualisation des résultats en temps réel</li>
+                                    <li>Export des données d'analyse</li>
+                                </ul>
+                                <h4>Résultats</h4>
+                                <div class="project-stats">
+                                    <div class="stat">
+                                        <span class="stat-value">92%</span>
+                                        <span class="stat-label">Précision</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-tech">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">PyTorch</span>
+                                <span class="tech-badge">Torchvision</span>
+                                <span class="tech-badge">ResNet</span>
+                                <span class="tech-badge">TensorBoard</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/IbrahimDammak" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+                                    Voir sur GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <figure class="project-image">
+                            <div class="project-overlay">
+                                <span class="project-category">Web Application</span>
+                            </div>
+                        </figure>
+                        <div class="project-content">
+                            <h3>Gestionnaire de Randonnée</h3>
+                            <p class="project-context">Projet Académique - FSEG Sfax</p>
+                            <p class="project-description">
+                                Application web complète de gestion de randonnées avec cadrage du besoin, 
+                                conception d'un MVP et définition de KPIs d'usage.
+                            </p>
+                            <div class="project-details">
+                                <h4>Fonctionnalités</h4>
+                                <ul>
+                                    <li>Gestion des parcours de randonnée</li>
+                                    <li>Suivi des participants</li>
+                                    <li>Système de réservation</li>
+                                    <li>Galerie photos avec API Unsplash</li>
+                                </ul>
+                                <h4>Résultats</h4>
+                                <div class="project-stats">
+                                    <div class="stat">
+                                        <span class="stat-value">+30%</span>
+                                        <span class="stat-label">Engagement</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-value">-25%</span>
+                                        <span class="stat-label">Tâches admin</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-tech">
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">HTML/CSS/JS</span>
+                                <span class="tech-badge">Bootstrap</span>
+                                <span class="tech-badge">API Unsplash</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/IbrahimDammak" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+                                    Voir sur GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <figure class="project-image">
+                            <div class="project-overlay">
+                                <span class="project-category">Full Stack</span>
+                            </div>
+                        </figure>
+                        <div class="project-content">
+                            <h3>Gestion des Emplois du Temps</h3>
+                            <p class="project-context">Stage - Ministère de la Jeunesse et des Sports</p>
+                            <p class="project-description">
+                                Application web d'automatisation des emplois du temps des enseignants 
+                                de sport avec workflow de signatures et messagerie interne.
+                            </p>
+                            <div class="project-details">
+                                <h4>Fonctionnalités</h4>
+                                <ul>
+                                    <li>Authentification sécurisée JWT</li>
+                                    <li>Workflow de signatures numériques</li>
+                                    <li>Messagerie interne</li>
+                                    <li>Visualisation des plannings</li>
+                                    <li>Pipeline CI/CD automatisé</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <span class="tech-badge">Java</span>
+                                <span class="tech-badge">Spring Boot</span>
+                                <span class="tech-badge">React.js</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">Docker</span>
+                                <span class="tech-badge">GitHub Actions</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card">
+                        <figure class="project-image">
+                            <div class="project-overlay">
+                                <span class="project-category">Backend</span>
+                            </div>
+                        </figure>
+                        <div class="project-content">
+                            <h3>Application de Gestion RH</h3>
+                            <p class="project-context">Stage - SofiaTech</p>
+                            <p class="project-description">
+                                Contribution au développement d'une application web de gestion RH 
+                                avec optimisation des parcours utilisateurs.
+                            </p>
+                            <div class="project-details">
+                                <h4>Fonctionnalités</h4>
+                                <ul>
+                                    <li>Authentification JWT</li>
+                                    <li>Gestion des employés</li>
+                                    <li>Suivi des congés</li>
+                                    <li>Rapports et statistiques</li>
+                                </ul>
+                                <h4>Impact</h4>
+                                <div class="project-stats">
+                                    <div class="stat">
+                                        <span class="stat-value">~10h</span>
+                                        <span class="stat-label">Gain/semaine</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-tech">
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">Express.js</span>
+                                <span class="tech-badge">Sequelize</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">JWT</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section class="courses-section section section-alt" aria-labelledby="courses-title">
+            <div class="container">
+                <h2 id="courses-title" class="section-title">Cours & Matières</h2>
+                
+                <div class="courses-categories">
+                    <!-- Category 1: Programming -->
+                    <article class="course-category">
+                        <h3>Programmation & Développement</h3>
+                        <ul class="courses-list">
+                            <li>
+                                <span class="course-name">Programmation Orientée Objet (Java)</span>
+                                <span class="course-level advanced">Avancé</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Développement Web (HTML, CSS, JavaScript)</span>
+                                <span class="course-level advanced">Avancé</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Frameworks Backend (Spring Boot, Node.js)</span>
+                                <span class="course-level advanced">Avancé</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Frameworks Frontend (React, Angular)</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Développement Mobile (Flutter)</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Category 2: Database -->
+                    <article class="course-category">
+                        <h3>Bases de Données</h3>
+                        <ul class="courses-list">
+                            <li>
+                                <span class="course-name">Conception de Bases de Données (SQL)</span>
+                                <span class="course-level advanced">Avancé</span>
+                            </li>
+                            <li>
+                                <span class="course-name">PL/SQL et Procédures Stockées</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Administration Oracle</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Category 3: Software Engineering -->
+                    <article class="course-category">
+                        <h3>Génie Logiciel</h3>
+                        <ul class="courses-list">
+                            <li>
+                                <span class="course-name">Méthodologies Agile (Scrum)</span>
+                                <span class="course-level advanced">Avancé</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Conception UML</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Architecture Logicielle</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                            <li>
+                                <span class="course-name">DevOps et CI/CD</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <!-- Category 4: Management -->
+                    <article class="course-category">
+                        <h3>Gestion & Management</h3>
+                        <ul class="courses-list">
+                            <li>
+                                <span class="course-name">Gestion de Projet IT</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Systèmes d'Information</span>
+                                <span class="course-level intermediate">Intermédiaire</span>
+                            </li>
+                            <li>
+                                <span class="course-name">Économie et Comptabilité</span>
+                                <span class="course-level beginner">Base</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p class="footer-name">Ibrahim DAMMAK</p>
+                    <p class="footer-role">Consultant Tech Junior</p>
+                </div>
+                <nav class="footer-social" aria-label="Liens réseaux sociaux">
+                    <ul class="social-links">
+                        <li>
+                            <a href="https://linkedin.com/in/ibrahim-damak/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvelle fenêtre)">
+                                LinkedIn
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/IbrahimDammak" target="_blank" rel="noopener noreferrer" aria-label="GitHub (nouvelle fenêtre)">
+                                GitHub
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ibrahim DAMMAK. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

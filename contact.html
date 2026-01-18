@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez Ibrahim DAMMAK - Consultant Tech Junior">
+    <meta name="author" content="Ibrahim DAMMAK">
+    <title>Contact | Ibrahim DAMMAK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lexend:wght@100..900&family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Header with Navigation -->
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Accueil - Ibrahim DAMMAK">
+                    <span class="logo-text">Ibrahim DAMMAK</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+                <span class="hamburger"></span>
+            </button>
+            <nav id="main-nav" class="main-nav" role="navigation" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="academics.html" class="nav-link">Parcours</a></li>
+                    <li><a href="skills.html" class="nav-link">Compétences</a></li>
+                    <li><a href="experience.html" class="nav-link">Expériences</a></li>
+                    <li><a href="events.html" class="nav-link">Événements</a></li>
+                    <li><a href="courses.html" class="nav-link">Projets</a></li>
+                    <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+                    <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title">Contactez-moi</h1>
+                <p class="page-subtitle">Je serai ravi d'échanger avec vous</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <aside class="contact-info">
+                        <h2 id="contact-title">Informations de Contact</h2>
+                        <p class="contact-intro">
+                            N'hésitez pas à me contacter pour discuter de vos projets, 
+                            d'opportunités professionnelles ou simplement pour échanger.
+                        </p>
+
+                        <div class="contact-methods">
+                            <article class="contact-method">
+                                <span class="contact-icon" aria-hidden="true"></span>
+                                <div>
+                                    <h3>Email</h3>
+                                    <a href="mailto:contactdammakibrahim@gmail.com">contactdammakibrahim@gmail.com</a>
+                                </div>
+                            </article>
+
+                            <article class="contact-method">
+                                <span class="contact-icon" aria-hidden="true"></span>
+                                <div>
+                                    <h3>Téléphone</h3>
+                                    <a href="tel:+21654631313">+216 54 631 313</a>
+                                </div>
+                            </article>
+
+                            <article class="contact-method">
+                                <span class="contact-icon" aria-hidden="true"></span>
+                                <div>
+                                    <h3>Localisation</h3>
+                                    <p>Sfax • Tunis, Tunisie</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="contact-social">
+                            <h3>Me suivre</h3>
+                            <div class="social-buttons">
+                                <a href="https://linkedin.com/in/ibrahim-damak/" target="_blank" rel="noopener noreferrer" class="social-btn linkedin" aria-label="LinkedIn (nouvelle fenêtre)">
+                                    <span aria-hidden="true">in</span> LinkedIn
+                                </a>
+                                <a href="https://github.com/IbrahimDammak" target="_blank" rel="noopener noreferrer" class="social-btn github" aria-label="GitHub (nouvelle fenêtre)">
+                                    <span aria-hidden="true">⌨</span> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container">
+                        <h2>Envoyez-moi un message</h2>
+                        
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">
+                                    Nom complet <span class="required" aria-label="champ obligatoire">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    required 
+                                    minlength="2"
+                                    autocomplete="name"
+                                    aria-describedby="name-error"
+                                    placeholder="Votre nom"
+                                >
+                                <span id="name-error" class="error-message" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">
+                                    Email <span class="required" aria-label="champ obligatoire">*</span>
+                                </label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required 
+                                    autocomplete="email"
+                                    aria-describedby="email-error"
+                                    placeholder="votre@email.com"
+                                >
+                                <span id="email-error" class="error-message" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone"
+                                    autocomplete="tel"
+                                    placeholder="+216 XX XXX XXX"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">
+                                    Sujet <span class="required" aria-label="champ obligatoire">*</span>
+                                </label>
+                                <select id="subject" name="subject" required aria-describedby="subject-error">
+                                    <option value="">-- Choisir un sujet --</option>
+                                    <option value="opportunity">Opportunité professionnelle</option>
+                                    <option value="project">Projet / Collaboration</option>
+                                    <option value="question">Question générale</option>
+                                    <option value="other">Autre</option>
+                                </select>
+                                <span id="subject-error" class="error-message" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">
+                                    Message <span class="required" aria-label="champ obligatoire">*</span>
+                                </label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    rows="6" 
+                                    required 
+                                    minlength="10"
+                                    aria-describedby="message-error"
+                                    placeholder="Votre message..."
+                                ></textarea>
+                                <span id="message-error" class="error-message" role="alert" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">
+                                    Je souhaite recevoir des actualités par email
+                                </label>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary btn-large">
+                                    Envoyer le message
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div id="success-message" class="success-message" style="display: none;" role="alert" aria-live="polite">
+                            <div class="success-icon" aria-hidden="true"></div>
+                            <h3>Message envoyé avec succès !</h3>
+                            <p>Merci pour votre message. Je vous répondrai dans les plus brefs délais.</p>
+                            <p class="success-info">
+                                Vous pouvez également m'envoyer directement un email à 
+                                <a href="mailto:contactdammakibrahim@gmail.com">contactdammakibrahim@gmail.com</a>
+                            </p>
+                            <button id="send-another" class="btn btn-secondary">Envoyer un autre message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section (Placeholder) -->
+        <section class="map-section section section-alt" aria-labelledby="map-title">
+            <div class="container">
+                <h2 id="map-title" class="section-title">Où me trouver</h2>
+                <div class="map-placeholder">
+                    <div class="map-content">
+                        <div class="location-cards">
+                            <article class="location-card">
+                                <h3>Tunisie</h3>
+                                <p><strong>Sfax</strong> - Ville natale</p>
+                                <p><strong>Tunis</strong> - Expérience professionnelle</p>
+                            </article>
+                        </div>
+                        <p class="map-note">
+                            <em>Disponible pour des missions en présentiel ou à distance.</em>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p class="footer-name">Ibrahim DAMMAK</p>
+                    <p class="footer-role">Consultant Tech Junior</p>
+                </div>
+                <nav class="footer-social" aria-label="Liens réseaux sociaux">
+                    <ul class="social-links">
+                        <li>
+                            <a href="https://linkedin.com/in/ibrahim-damak/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvelle fenêtre)">
+                                LinkedIn
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/IbrahimDammak" target="_blank" rel="noopener noreferrer" aria-label="GitHub (nouvelle fenêtre)">
+                                GitHub
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ibrahim DAMMAK. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
