@@ -1,7 +1,3 @@
-/**
- * IBRAHIM DAMMAK - PORTFOLIO
- * Simplified JavaScript
- */
 
 document.addEventListener('DOMContentLoaded', function() {
     initMobileNav();
